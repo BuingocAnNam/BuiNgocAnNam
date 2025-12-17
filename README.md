@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**BuingocAnNam/BuiNgocAnNam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1 align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&pause=600&color=00FF9C&center=true&vCenter=true&width=1200&lines=ACCESS+GRANTED;ROOT+MODE+ENABLED;Bui+Ngoc+An+Nam;ABSOLUTE+FINAL+HACKER+PROFILE;Python+Developer+%7C+Cyber+Security;Offensive+Mindset+%7C+Red+Team+Thinking;Matrix+Online+%7C+System+Fully+Compromised" /></h1><p align="center"><img src="https://komarev.com/ghpvc/?username=BuingoCanNam&label=PROFILE+VIEWS&color=00ff9c&style=for-the-badge"/></p><pre><code>[BOOT] Initializing BlackOps Kernel ............ OK
+[LOAD] Python Core Engine ...................... OK
+[LOAD] JavaScript Runtime ...................... OK
+[LOAD] Linux Kernel Sync ....................... OK
+[LOAD] Git / Docker Infrastructure ............. OK
+[LOAD] Network / Proxy / Automation Modules ... OK
+[ARM ] Offensive Toolchain + Exploit Stack ..... READY
+[STAT] No Have </code></pre><pre><code>Alias        : BuingoCanNam
+Rank         : ROOT / OPERATOR
+Role         : Python Developer | Cyber Security
+Mindset      : Offensive • Automation • Reverse Engineering
+Environment  : Linux • Docker • Cloud • VPS
+Focus        : Tooling • Exploit Research • Optimization • Red Team</code></pre><p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="58"/><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="48"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="58"/><img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="48"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="58"/><img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="48"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="58"/><img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="48"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="58"/></p><p align="center"><img src="https://media.giphy.com/media/26ufnwz3wDUli7GU0/giphy.gif" width="500"/></p><p align="center"><a href="https://t.me/BuiNgocAnNam"><img src="https://img.shields.io/badge/Telegram-00FF9C?style=for-the-badge&logo=telegram&logoColor=black"/></a><a href="mailto:BuiNgocAnNam@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF3131?style=for-the-badge&logo=gmail&logoColor=white"/></a><a href="https://github.com/BuingoCanNam"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF9C"/></a></p><p align="center"><img src="https://github-readme-stats.vercel.app/api?username=BuingoCanNam&show_icons=true&theme=chartreuse-dark&hide_border=true"/></p><p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BuingoCanNam&layout=compact&theme=chartreuse-dark&hide_border=true"/></p><p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=00FF9C&height=180&section=footer"/></p>
